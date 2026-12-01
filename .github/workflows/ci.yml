@@ -5,11 +5,9 @@ on:
   push:
     branches:
       - main
-
   pull_request:
     branches:
       - main
-
   workflow_dispatch:
 
 permissions:
@@ -30,12 +28,10 @@ jobs:
           dotnet-version: '10.0.x'
 
       - name: Restore dependencies
-        run: dotnet restore GithubActions.sln
+        run: dotnet restore GithubActions.slnx
 
       - name: Build solution
-        run: dotnet build GithubActions.sln --configuration Release --no-restore
-
+        run: dotnet build GithubActions.slnx --configuration Release --no-restore
 
       - name: Run automated tests
         run: dotnet test GithubActions.Tests/GithubActions.Tests.csproj --configuration Release --no-build
-
