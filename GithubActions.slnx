@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="GithubActions.Api/GithubActions.Api.csproj" />
+  <Project Path="GithubActions.Tests/GithubActions.Tests.csproj" />
 </Solution>
